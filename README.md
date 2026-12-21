@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 51,843 · **Forks**: 10,311 · **Open issues**: 4,943 · **Contributors**: 1,057
+- **Stars**: 51,842 · **Forks**: 10,311 · **Open issues**: 4,943 · **Contributors**: 1,057
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 43 | 0 | 2 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 59 | 2 | 3 | 0 |
-| 90d | 2026-09-21 | 0 | 1 | 65 | 4 | 3 | 1 |
-| last180d | 2026-06-23 | 0 | 7 | 70 | 5 | 8 | 11 |
-| 360d | 2025-12-25 | 0 | 16 | 82 | 16 | 15 | 27 |
-| last720d | 2024-12-30 | 2 | 42 | 105 | 45 | 39 | 83 |
+| 30d | 2026-11-21 | 0 | 0 | 42 | 0 | 1 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 57 | 2 | 3 | 0 |
+| 90d | 2026-09-22 | 0 | 1 | 65 | 3 | 3 | 1 |
+| last180d | 2026-06-24 | 0 | 7 | 70 | 5 | 8 | 11 |
+| 360d | 2025-12-26 | 0 | 16 | 82 | 15 | 15 | 27 |
+| last720d | 2024-12-31 | 2 | 42 | 105 | 45 | 39 | 79 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jekyll lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:49:40Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:21:25Z._
